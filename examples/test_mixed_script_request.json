@@ -1,0 +1,73 @@
+{
+  "type": "invoice",
+  "document_number": "MIXED-SCRIPT-001",
+  "date": "2024-01-15",
+  "company": {
+    "name": "Multi-Language Company",
+    "address": "123 Unicode Street, Global City",
+    "phone": "+1 234 567 8900",
+    "email": "test@multilang.com"
+  },
+  "billing_address": {
+    "name": "Customer Name",
+    "address": "456 Customer Avenue, Customer City",
+    "country": "International"
+  },
+  "products": [
+    {
+      "name": "Mixed Script Product - English العربية বাংলা हिन्दी 中文",
+      "description": "This product demonstrates multi-language support including Arabic (العربية), Bengali (বাংলা), Hindi (हिन्दी), Chinese (中文), Greek (Ελληνικά), Russian (Русский), and Japanese (日本語)",
+      "sku": "MIXED-001",
+      "qty": 1,
+      "unit_price": 199.99,
+      "currency": "USD",
+      "total": 199.99
+    },
+    {
+      "name": "Arabic Product - منتج عربي",
+      "description": "منتج عالي الجودة مع دعم اللغة العربية الكامل",
+      "sku": "AR-001",
+      "qty": 1,
+      "unit_price": 150.0,
+      "currency": "USD",
+      "total": 150.0
+    },
+    {
+      "name": "Bengali Product - বাংলা পণ্য",
+      "description": "উচ্চ মানের পণ্য যা সম্পূর্ণ বাংলা ভাষা সমর্থন করে",
+      "sku": "BN-001",
+      "qty": 1,
+      "unit_price": 175.0,
+      "currency": "USD",
+      "total": 175.0
+    },
+    {
+      "name": "Hindi Product - हिन्दी उत्पाद",
+      "description": "उच्च गुणवत्ता वाला उत्पाद जो पूर्ण हिन्दी भाषा समर्थन प्रदान करता है",
+      "sku": "HI-001",
+      "qty": 1,
+      "unit_price": 225.0,
+      "currency": "USD",
+      "total": 225.0
+    },
+    {
+      "name": "Chinese Product - 中文产品",
+      "description": "高质量产品，提供完整的中文语言支持",
+      "sku": "ZH-001",
+      "qty": 1,
+      "unit_price": 189.99,
+      "currency": "USD",
+      "total": 189.99
+    }
+  ],
+  "totals": {
+    "subtotal": 939.98,
+    "tax": 93.99,
+    "grand_total": 1033.97,
+    "currency": "USD"
+  },
+  "config": {
+    "page_size": "A4",
+    "watermark": "MULTILINGUAL TEST"
+  }
+}

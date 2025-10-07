@@ -1,0 +1,133 @@
+We need Build a language-, currency-, and layout-flexible PDF generation microservice for eCommerce documents such as Invoices, Credit Notes, and Delivery Notes, ensuring high-quality rendering, auto pagination, and multi-language text support — without relying on paid libraries.
+
+Deeply study oddo pdf tools: /Users/rakib/Projects/pdf/odoo-19.0.post20251006/odoo/tools/pdf
+it has also arabic support /Users/rakib/Projects/pdf/odoo-19.0.post20251006/odoo/tools/arabic_reshaper
+
+
+Features & Capabilities
+🧾 Document Features
+
+Generate Invoice, Credit Note, and Delivery Note dynamically.
+Support auto page breaks (content-dependent, not pre-calculated).
+Handle large datasets (100+ products, multi-page).
+Optional background image and watermark rendering.
+Optional company branding and logo placement.
+
+🌍 Language & Font Support
+Full Unicode support (mixed scripts: Bengali, Arabic, Chinese, Cyrillic, etc.).
+Detect and render fonts per character group (e.g. NotoSans family).
+Support Right-to-Left (RTL) scripts where required (Arabic, Hebrew).
+
+💱 Currency & Number Formatting
+Auto-format based on locale using babel (e.g. USD → $1,234.56, EUR → 1.234,56 €).
+Convert numeric totals into words (num2words) respecting locale.
+Include localized date, address, and text direction.
+
+🖼️ Image Handling
+Allow embedded product images (URLs or base64) optional.
+Optimize large background image → convert to single compressed layer (avoid multi-MB PDFs).
+
+⚙️ Flexibility
+JSON-based configuration — no templates required.
+API-first design for SaaS integration.
+Extensible for future themes (e.g., simple, modern, official).
+
+API Design
+Endpoint:
+POST /api/pdf/generate
+
+Request:
+JSON payload sample:
+{
+  "type": "invoice",
+  "company": {
+    "name": "Dropmatix Ltd.",
+    "address": "123 Global Trade Center, Berlin, Germany",
+    "phone": "+49 123 456789",
+    "email": "support@dropmatix.com"
+  },
+  "billing_address": {
+    "name": "আব্দুল করিম",
+    "address": "ঢাকা, বাংলাদেশ",
+    "country": "Bangladesh"
+  },
+  "shipping_address": {
+    "name": "John Chen",
+    "address": "Shanghai Road 45, 中国上海",
+    "country": "China"
+  },
+  "products": [
+    {
+      "name": "蓝牙耳机 Bluetooth Earphones ব্লুটুথ হেডফোন",
+      "sku": "BT123",
+      "qty": 2,
+      "unit_price": 49.99,
+      "currency": "USD",
+      "total": 99.98
+    }
+  ],
+  "totals": {
+    "subtotal": 99.98,
+    "tax": 15.00,
+    "grand_total": 114.98,
+    "currency": "USD"
+  },
+  "config": {
+    "page_margin": { "top": 20, "bottom": 30, "left": 25, "right": 25 },
+    "background_template": "/assets/invoice_bg.png",
+    "watermark": "PAID"
+  }
+}
+
+
+Response:
+PDF file as binary stream with headers:
+
+Content-Type: application/pdf
+Content-Disposition: attachment; filename="invoice_1234.pdf"
+
+Performance & Optimization
+Use Pillow for background/image compression.
+Reuse fonts (load once, cache globally).
+Avoid layout recalculations (flow-based text frame logic).
+
+Enterprise Readiness
+Stateless microservice (compatible with Kubernetes & Docker).
+Locale-aware, extensible, and fully open-source.
+Ready for integration with eCommerce, ERP, and accounting systems.
+
+
+Example languages to test:
+"আব্দুল করিম"
+"English — Hello world!",
+"Deutsch — Grüße für München, Straße",
+"Français — Été, façade, cœur",
+"Español — Próximo, acción, niño",
+"Português — Informação, São Paulo",
+"Italiano — Perché, città, caffè",
+"Polski — Zażółć gęślą jaźń",
+"Nederlands — één, twee, drie",
+"Türkçe — İstasyon, çalışıyor mu?",
+"Русский — Привет мир",
+"Ελληνικά — Καλημέρα κόσμε",
+"العربية — مرحبًا بالعالم",
+"বাংলা — লিনাক্সে বাংলা ফন্ট ঠিক",
+"हिन्दी — नमस्ते दुनिया",
+"ไทย — สวัสดีชาวโลก",
+"中文 — 你好, 世界",
+"日本語 — こんにちは世界",
+"한국어 — 안녕하세요 세계",
+"Deutsch (DE/AT) — Grüße aus Österreich, Straße",
+"Български (BG) — Здравей свят",
+"Čeština (CZ) — Dobrý den, žluťoučký kůň",
+"Ελληνικά (EL) — Καλημέρα κόσμε",
+"Español (ES) — Próximo, acción, niño",
+"Hrvatski (HR) — Dobar dan, čćžšđ",
+"Magyar (HU) — Jó napot kívánok, őű",
+"Italiano (IT) — Perché, città, caffè",
+"Lietuvių (LT) — Labas pasauli, ąčęėįšųūž",
+"Polski (PL) — Zażółć gęślą jaźń",
+"Português (PT) — Informação, São Paulo",
+"Română (RO) — Bună ziua, ăâșț",
+"Slovenčina (SK) — Dobrý deň, žĺčť š",
+"Slovenščina (SL) — Dober dan, čšž"

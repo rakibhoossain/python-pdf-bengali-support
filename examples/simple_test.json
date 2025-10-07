@@ -1,0 +1,40 @@
+{
+  "type": "invoice",
+  "document_number": "SIMPLE-001",
+  "date": "2024-01-15",
+  "company": {
+    "name": "Test Company Ltd.",
+    "address": "123 Test Street, Test City",
+    "phone": "+1 234 567 8900",
+    "email": "test@company.com"
+  },
+  "billing_address": {
+    "name": "John Doe",
+    "address": "456 Customer Street, Customer City",
+    "country": "USA"
+  },
+  "products": [
+    {
+      "name": "Test Product 1",
+      "sku": "TP001",
+      "qty": 2,
+      "unit_price": 50.00,
+      "currency": "USD",
+      "total": 100.00
+    },
+    {
+      "name": "Test Product 2",
+      "sku": "TP002",
+      "qty": 1,
+      "unit_price": 75.00,
+      "currency": "USD",
+      "total": 75.00
+    }
+  ],
+  "totals": {
+    "subtotal": 175.00,
+    "tax": 17.50,
+    "grand_total": 192.50,
+    "currency": "USD"
+  }
+}

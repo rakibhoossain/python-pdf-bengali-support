@@ -1,0 +1,105 @@
+{
+  "type": "invoice",
+  "document_number": "INV-2024-001",
+  "date": "2024-01-15",
+  "due_date": "2024-02-15",
+  "company": {
+    "name": "Dropmatix Ltd.",
+    "address": "123 Global Trade Center, Berlin, Germany",
+    "city": "Berlin",
+    "state": "Berlin",
+    "postal_code": "10115",
+    "country": "Germany",
+    "phone": "+49 123 456789",
+    "email": "support@dropmatix.com",
+    "tax_id": "DE123456789",
+    "registration_number": "HRB 12345"
+  },
+  "billing_address": {
+    "name": "আব্দুল করিম",
+    "address": "ঢাকা, বাংলাদেশ",
+    "city": "Dhaka",
+    "country": "Bangladesh",
+    "phone": "+880 1234567890",
+    "email": "abdul.karim@example.com"
+  },
+  "shipping_address": {
+    "name": "John Chen",
+    "address": "Shanghai Road 45, 中国上海",
+    "city": "Shanghai",
+    "state": "Shanghai",
+    "postal_code": "200000",
+    "country": "China",
+    "phone": "+86 138 0013 8000"
+  },
+  "products": [
+    {
+      "name": "蓝牙耳机 Bluetooth Earphones ব্লুটুথ হেডফোন",
+      "sku": "BT123",
+      "description": "High-quality wireless Bluetooth earphones with noise cancellation",
+      "qty": 2,
+      "unit_price": 49.99,
+      "currency": "USD",
+      "total": 99.98
+    },
+    {
+      "name": "Smartphone Case - واقي الهاتف الذكي",
+      "sku": "SC456",
+      "description": "Protective case for smartphones with Arabic text support",
+      "qty": 5,
+      "unit_price": 15.50,
+      "currency": "USD",
+      "total": 77.50
+    },
+    {
+      "name": "USB Cable - Καλώδιο USB",
+      "sku": "USB789",
+      "description": "High-speed USB-C cable with Greek labeling",
+      "qty": 3,
+      "unit_price": 12.99,
+      "currency": "USD",
+      "total": 38.97
+    },
+    {
+      "name": "Wireless Mouse - Мышь беспроводная",
+      "sku": "WM101",
+      "description": "Ergonomic wireless mouse with Russian text",
+      "qty": 1,
+      "unit_price": 29.99,
+      "currency": "USD",
+      "total": 29.99
+    },
+    {
+      "name": "Keyboard - キーボード",
+      "sku": "KB202",
+      "description": "Mechanical keyboard with Japanese characters",
+      "qty": 1,
+      "unit_price": 89.99,
+      "currency": "USD",
+      "total": 89.99
+    }
+  ],
+  "totals": {
+    "subtotal": 336.43,
+    "tax": 33.64,
+    "discount": 10.00,
+    "shipping": 15.00,
+    "grand_total": 375.07,
+    "currency": "USD"
+  },
+  "config": {
+    "page_margin": {
+      "top": 20,
+      "bottom": 30,
+      "left": 25,
+      "right": 25
+    },
+    "page_size": "A4",
+    "font_size": 10,
+
+    "watermark": "SAMPLE"
+  },
+  "notes": "Thank you for your business! This invoice demonstrates multi-language support including Arabic (العربية), Bengali (বাংলা), Chinese (中文), Greek (Ελληνικά), Russian (Русский), and Japanese (日本語).",
+  "terms": "Payment is due within 30 days. Late payments may incur additional charges. All prices are in USD unless otherwise specified.",
+  "locale": "en_US"
+}

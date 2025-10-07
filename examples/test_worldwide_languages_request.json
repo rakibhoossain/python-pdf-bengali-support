@@ -1,0 +1,338 @@
+{
+  "type": "invoice",
+  "document_number": "WORLDWIDE-LANG-001",
+  "date": "2024-01-15",
+  "company": {
+    "name": "Worldwide Languages Testing Company — বিশ্বব্যাপী ভাষা পরীক্ষা কোম্পানি",
+    "address": "123 Global Street, International City — ১২ৃ গ্লোবাল স্ট্রিট, আন্তর্জাতিক শহর",
+    "phone": "+1-800-WORLDWIDE",
+    "email": "test@worldwide-languages.com"
+  },
+  "billing_address": {
+    "name": "Global Customer — বিশ্বব্যাপী গ্রাহক",
+    "address": "456 Customer Avenue — ৪৫৬ গ্রাহক এভিনিউ",
+    "city": "Customer City — গ্রাহক শহর",
+    "state": "Customer State — গ্রাহক রাজ্য",
+    "postal_code": "12345",
+    "country": "Global Country — বিশ্বব্যাপী দেশ"
+  },
+  "shipping_address": {
+    "name": "Shipping Recipient — শিপিং প্রাপক",
+    "address": "789 Shipping Street — ৭৮৯ শিপিং স্ট্রিট",
+    "city": "Shipping City — শিপিং শহর",
+    "state": "Shipping State — শিপিং রাজ্য",
+    "postal_code": "54321",
+    "country": "Shipping Country — শিপিং দেশ"
+  },
+  "products": [
+    {
+      "name": "Product 01: আব্দুল করিম",
+      "description": "Description for আব্দুল করিম - Testing worldwide language support",
+      "sku": "LANG-001",
+      "qty": 1,
+      "unit_price": 100.0,
+      "currency": "USD",
+      "total": 100.0
+    },
+    {
+      "name": "Product 02: English — Hello world!",
+      "description": "Description for English — Hello world! - Testing worldwide language support",
+      "sku": "LANG-002",
+      "qty": 1,
+      "unit_price": 200.0,
+      "currency": "USD",
+      "total": 200.0
+    },
+    {
+      "name": "Product 03: Deutsch — Grüße für München, Straße",
+      "description": "Description for Deutsch — Grüße für München, Straße - Testing worldwide language support",
+      "sku": "LANG-003",
+      "qty": 1,
+      "unit_price": 300.0,
+      "currency": "USD",
+      "total": 300.0
+    },
+    {
+      "name": "Product 04: Français — Été, façade, cœur",
+      "description": "Description for Français — Été, façade, cœur - Testing worldwide language support",
+      "sku": "LANG-004",
+      "qty": 1,
+      "unit_price": 400.0,
+      "currency": "USD",
+      "total": 400.0
+    },
+    {
+      "name": "Product 05: Español — Próximo, acción, niño",
+      "description": "Description for Español — Próximo, acción, niño - Testing worldwide language support",
+      "sku": "LANG-005",
+      "qty": 1,
+      "unit_price": 500.0,
+      "currency": "USD",
+      "total": 500.0
+    },
+    {
+      "name": "Product 06: Português — Informação, São Paulo",
+      "description": "Description for Português — Informação, São Paulo - Testing worldwide language support",
+      "sku": "LANG-006",
+      "qty": 1,
+      "unit_price": 600.0,
+      "currency": "USD",
+      "total": 600.0
+    },
+    {
+      "name": "Product 07: Italiano — Perché, città, caffè",
+      "description": "Description for Italiano — Perché, città, caffè - Testing worldwide language support",
+      "sku": "LANG-007",
+      "qty": 1,
+      "unit_price": 700.0,
+      "currency": "USD",
+      "total": 700.0
+    },
+    {
+      "name": "Product 08: Polski — Zażółć gęślą jaźń",
+      "description": "Description for Polski — Zażółć gęślą jaźń - Testing worldwide language support",
+      "sku": "LANG-008",
+      "qty": 1,
+      "unit_price": 800.0,
+      "currency": "USD",
+      "total": 800.0
+    },
+    {
+      "name": "Product 09: Nederlands — één, twee, drie",
+      "description": "Description for Nederlands — één, twee, drie - Testing worldwide language support",
+      "sku": "LANG-009",
+      "qty": 1,
+      "unit_price": 900.0,
+      "currency": "USD",
+      "total": 900.0
+    },
+    {
+      "name": "Product 10: Türkçe — İstasyon, çalışıyor mu?",
+      "description": "Description for Türkçe — İstasyon, çalışıyor mu? - Testing worldwide language support",
+      "sku": "LANG-010",
+      "qty": 1,
+      "unit_price": 1000.0,
+      "currency": "USD",
+      "total": 1000.0
+    },
+    {
+      "name": "Product 11: Русский — Привет мир",
+      "description": "Description for Русский — Привет мир - Testing worldwide language support",
+      "sku": "LANG-011",
+      "qty": 1,
+      "unit_price": 1100.0,
+      "currency": "USD",
+      "total": 1100.0
+    },
+    {
+      "name": "Product 12: Ελληνικά — Καλημέρα κόσμε",
+      "description": "Description for Ελληνικά — Καλημέρα κόσμε - Testing worldwide language support",
+      "sku": "LANG-012",
+      "qty": 1,
+      "unit_price": 1200.0,
+      "currency": "USD",
+      "total": 1200.0
+    },
+    {
+      "name": "Product 13: العربية — مرحبًا بالعالم",
+      "description": "Description for العربية — مرحبًا بالعالم - Testing worldwide language support",
+      "sku": "LANG-013",
+      "qty": 1,
+      "unit_price": 1300.0,
+      "currency": "USD",
+      "total": 1300.0
+    },
+    {
+      "name": "Product 14: বাংলা — লিনাক্সে বাংলা ফন্ট ঠিক",
+      "description": "Description for বাংলা — লিনাক্সে বাংলা ফন্ট ঠিক - Testing worldwide language support",
+      "sku": "LANG-014",
+      "qty": 1,
+      "unit_price": 1400.0,
+      "currency": "USD",
+      "total": 1400.0
+    },
+    {
+      "name": "Product 15: हिन्दी — नमस्ते दुनिया",
+      "description": "Description for हिन्दी — नमस्ते दुनिया - Testing worldwide language support",
+      "sku": "LANG-015",
+      "qty": 1,
+      "unit_price": 1500.0,
+      "currency": "USD",
+      "total": 1500.0
+    },
+    {
+      "name": "Product 16: ไทย — สวัสดีชาวโลก",
+      "description": "Description for ไทย — สวัสดีชาวโลก - Testing worldwide language support",
+      "sku": "LANG-016",
+      "qty": 1,
+      "unit_price": 1600.0,
+      "currency": "USD",
+      "total": 1600.0
+    },
+    {
+      "name": "Product 17: 中文 — 你好, 世界",
+      "description": "Description for 中文 — 你好, 世界 - Testing worldwide language support",
+      "sku": "LANG-017",
+      "qty": 1,
+      "unit_price": 1700.0,
+      "currency": "USD",
+      "total": 1700.0
+    },
+    {
+      "name": "Product 18: 日本語 — こんにちは世界",
+      "description": "Description for 日本語 — こんにちは世界 - Testing worldwide language support",
+      "sku": "LANG-018",
+      "qty": 1,
+      "unit_price": 1800.0,
+      "currency": "USD",
+      "total": 1800.0
+    },
+    {
+      "name": "Product 19: 한국어 — 안녕하세요 세계",
+      "description": "Description for 한국어 — 안녕하세요 세계 - Testing worldwide language support",
+      "sku": "LANG-019",
+      "qty": 1,
+      "unit_price": 1900.0,
+      "currency": "USD",
+      "total": 1900.0
+    },
+    {
+      "name": "Product 20: Deutsch (DE/AT) — Grüße aus Österreich, Straße",
+      "description": "Description for Deutsch (DE/AT) — Grüße aus Österreich, Straße - Testing worldwide language support",
+      "sku": "LANG-020",
+      "qty": 1,
+      "unit_price": 2000.0,
+      "currency": "USD",
+      "total": 2000.0
+    },
+    {
+      "name": "Product 21: Български (BG) — Здравей свят",
+      "description": "Description for Български (BG) — Здравей свят - Testing worldwide language support",
+      "sku": "LANG-021",
+      "qty": 1,
+      "unit_price": 2100.0,
+      "currency": "USD",
+      "total": 2100.0
+    },
+    {
+      "name": "Product 22: Čeština (CZ) — Dobrý den, žluťoučký kůň",
+      "description": "Description for Čeština (CZ) — Dobrý den, žluťoučký kůň - Testing worldwide language support",
+      "sku": "LANG-022",
+      "qty": 1,
+      "unit_price": 2200.0,
+      "currency": "USD",
+      "total": 2200.0
+    },
+    {
+      "name": "Product 23: Ελληνικά (EL) — Καλημέρα κόσμε",
+      "description": "Description for Ελληνικά (EL) — Καλημέρα κόσμε - Testing worldwide language support",
+      "sku": "LANG-023",
+      "qty": 1,
+      "unit_price": 2300.0,
+      "currency": "USD",
+      "total": 2300.0
+    },
+    {
+      "name": "Product 24: Español (ES) — Próximo, acción, niño",
+      "description": "Description for Español (ES) — Próximo, acción, niño - Testing worldwide language support",
+      "sku": "LANG-024",
+      "qty": 1,
+      "unit_price": 2400.0,
+      "currency": "USD",
+      "total": 2400.0
+    },
+    {
+      "name": "Product 25: Hrvatski (HR) — Dobar dan, čćžšđ",
+      "description": "Description for Hrvatski (HR) — Dobar dan, čćžšđ - Testing worldwide language support",
+      "sku": "LANG-025",
+      "qty": 1,
+      "unit_price": 2500.0,
+      "currency": "USD",
+      "total": 2500.0
+    },
+    {
+      "name": "Product 26: Magyar (HU) — Jó napot kívánok, őű",
+      "description": "Description for Magyar (HU) — Jó napot kívánok, őű - Testing worldwide language support",
+      "sku": "LANG-026",
+      "qty": 1,
+      "unit_price": 2600.0,
+      "currency": "USD",
+      "total": 2600.0
+    },
+    {
+      "name": "Product 27: Italiano (IT) — Perché, città, caffè",
+      "description": "Description for Italiano (IT) — Perché, città, caffè - Testing worldwide language support",
+      "sku": "LANG-027",
+      "qty": 1,
+      "unit_price": 2700.0,
+      "currency": "USD",
+      "total": 2700.0
+    },
+    {
+      "name": "Product 28: Lietuvių (LT) — Labas pasauli, ąčęėįšųūž",
+      "description": "Description for Lietuvių (LT) — Labas pasauli, ąčęėįšųūž - Testing worldwide language support",
+      "sku": "LANG-028",
+      "qty": 1,
+      "unit_price": 2800.0,
+      "currency": "USD",
+      "total": 2800.0
+    },
+    {
+      "name": "Product 29: Polski (PL) — Zażółć gęślą jaźń",
+      "description": "Description for Polski (PL) — Zażółć gęślą jaźń - Testing worldwide language support",
+      "sku": "LANG-029",
+      "qty": 1,
+      "unit_price": 2900.0,
+      "currency": "USD",
+      "total": 2900.0
+    },
+    {
+      "name": "Product 30: Português (PT) — Informação, São Paulo",
+      "description": "Description for Português (PT) — Informação, São Paulo - Testing worldwide language support",
+      "sku": "LANG-030",
+      "qty": 1,
+      "unit_price": 3000.0,
+      "currency": "USD",
+      "total": 3000.0
+    },
+    {
+      "name": "Product 31: Română (RO) — Bună ziua, ăâșț",
+      "description": "Description for Română (RO) — Bună ziua, ăâșț - Testing worldwide language support",
+      "sku": "LANG-031",
+      "qty": 1,
+      "unit_price": 3100.0,
+      "currency": "USD",
+      "total": 3100.0
+    },
+    {
+      "name": "Product 32: Slovenčina (SK) — Dobrý deň, žĺčť š",
+      "description": "Description for Slovenčina (SK) — Dobrý deň, žĺčť š - Testing worldwide language support",
+      "sku": "LANG-032",
+      "qty": 1,
+      "unit_price": 3200.0,
+      "currency": "USD",
+      "total": 3200.0
+    },
+    {
+      "name": "Product 33: Slovenščina (SL) — Dober dan, čšž",
+      "description": "Description for Slovenščina (SL) — Dober dan, čšž - Testing worldwide language support",
+      "sku": "LANG-033",
+      "qty": 1,
+      "unit_price": 3300.0,
+      "currency": "USD",
+      "total": 3300.0
+    }
+  ],
+  "totals": {
+    "subtotal": 56100.0,
+    "tax": 5610.0,
+    "grand_total": 61710.0,
+    "currency": "USD"
+  },
+  "notes": "Worldwide Language Test — বিশ্বব্যাপী ভাষা পরীক্ষা: This invoice tests rendering of 33 different languages and scripts including Latin, Cyrillic, Greek, Arabic, Bengali, Devanagari, Thai, Chinese, Japanese, Korean, and various European languages with diacritics. All text should render correctly with appropriate fonts.",
+  "terms": "Language Support Terms — ভাষা সহায়তার শর্তাবলী: This system supports worldwide languages including RTL scripts (Arabic), complex scripts (Bengali, Hindi, Thai), CJK ideographs (Chinese, Japanese, Korean), and European languages with special characters. Font fallback ensures all characters display correctly.",
+  "config": {
+    "page_size": "A4",
+    "watermark": "WORLDWIDE LANGUAGES TEST — বিশ্বব্যাপী ভাষা পরীক্ষা"
+  }
+}

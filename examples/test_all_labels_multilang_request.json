@@ -1,0 +1,70 @@
+{
+  "type": "invoice",
+  "document_number": "চালান-বাংলা-০০১",
+  "date": "২০২৪-০১-১৫",
+  "company": {
+    "name": "বহুভাষিক প্রযুক্তি কোম্পানি লিমিটেড",
+    "address": "১২৩ প্রযুক্তি পার্ক, ঢাকা, বাংলাদেশ",
+    "phone": "+৮৮০ ১৭১২ ৩৪৫৬৭৮",
+    "email": "যোগাযোগ@বাংলাটেক.কম"
+  },
+  "billing_address": {
+    "name": "গ্রাহক আহমেদ হাসান",
+    "address": "৪৫৬ গ্রাহক এভিনিউ, চট্টগ্রাম",
+    "city": "চট্টগ্রাম",
+    "state": "চট্টগ্রাম বিভাগ",
+    "postal_code": "৪০০০",
+    "country": "বাংলাদেশ"
+  },
+  "shipping_address": {
+    "name": "পণ্য গ্রহণকারী মোহাম্মদ রহিম",
+    "address": "৭৮৯ পণ্য ডেলিভারি স্ট্রিট, সিলেট",
+    "city": "সিলেট",
+    "state": "সিলেট বিভাগ",
+    "postal_code": "৩১০০",
+    "country": "বাংলাদেশ"
+  },
+  "products": [
+    {
+      "name": "বাংলা পণ্য - উন্নত ল্যাপটপ কম্পিউটার",
+      "description": "এটি একটি উচ্চ মানের ল্যাপটপ কম্পিউটার যা ব্যবসায়িক কাজের জন্য উপযুক্ত",
+      "sku": "বাংলা-ল্যাপটপ-০০১",
+      "qty": 2,
+      "unit_price": 85000.0,
+      "currency": "BDT",
+      "total": 170000.0
+    },
+    {
+      "name": "আরবি পণ্য - جهاز كمبيوتر محمول متقدم",
+      "description": "هذا جهاز كمبيوتر محمول عالي الجودة مناسب للأعمال التجارية - এটি ব্যবসায়িক কাজের জন্য উপযুক্ত",
+      "sku": "আরবি-ল্যাপটপ-০০১",
+      "qty": 1,
+      "unit_price": 95000.0,
+      "currency": "BDT",
+      "total": 95000.0
+    },
+    {
+      "name": "চীনা পণ্য - 高级笔记本电脑",
+      "description": "这是一款适合商务工作的高质量笔记本电脑 - এটি ব্যবসায়িক কাজের জন্য উপযুক্ত উচ্চ মানের ল্যাপটপ",
+      "sku": "চীনা-ল্যাপটপ-০০১",
+      "qty": 1,
+      "unit_price": 75000.0,
+      "currency": "BDT",
+      "total": 75000.0
+    }
+  ],
+  "totals": {
+    "subtotal": 340000.0,
+    "discount": 17000.0,
+    "shipping": 5000.0,
+    "tax": 32800.0,
+    "grand_total": 360800.0,
+    "currency": "BDT"
+  },
+  "notes": "বিশেষ নির্দেশনা: এই চালানটি সম্পূর্ণ বাংলা ভাষায় তৈরি করা হয়েছে। সকল লেবেল এবং মান বহুভাষিক সমর্থন প্রদর্শন করে। Special Instructions: This invoice is created entirely in Bengali language. All labels and values demonstrate multilingual support.",
+  "terms": "পেমেন্ট শর্তাবলী: ৩০ দিনের মধ্যে সম্পূর্ণ পেমেন্ট করতে হবে। দেরিতে পেমেন্টের জন্য মাসিক ২% জরিমানা প্রযোজ্য। Payment Terms: Full payment must be made within 30 days. A monthly penalty of 2% applies for late payments.",
+  "config": {
+    "page_size": "A4",
+    "watermark": "বাংলা চালান নমুনা (BENGALI INVOICE SAMPLE)"
+  }
+}

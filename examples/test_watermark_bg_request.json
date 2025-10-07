@@ -1,0 +1,479 @@
+{
+  "type": "invoice",
+  "document_number": "WATERMARK-BG-001",
+  "date": "2024-01-15",
+  "company": {
+    "name": "Test Company with Background & Watermark",
+    "address": "123 Test Street, Test City, TC 12345",
+    "phone": "+1 234 567 8900",
+    "email": "test@company.com"
+  },
+  "billing_address": {
+    "name": "Customer Name",
+    "address": "456 Customer Avenue, Customer City, CC 67890",
+    "country": "Test Country"
+  },
+  "products": [
+    {
+      "name": "Product 1 - Multi-language test (বাংলা পণ্য 1 / हिन्दी उत्पाद 1 / منتج عربي 1)",
+      "description": "Detailed description for product 1 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 1। विस्तृत विवरण 1। وصف مفصل 1.",
+      "sku": "MULTI-001",
+      "qty": 1,
+      "unit_price": 100.0,
+      "currency": "USD",
+      "total": 100.0
+    },
+    {
+      "name": "Product 2 - Multi-language test (বাংলা পণ্য 2 / हिन्दी उत्पाद 2 / منتج عربي 2)",
+      "description": "Detailed description for product 2 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 2। विस्तृत विवरण 2। وصف مفصل 2.",
+      "sku": "MULTI-002",
+      "qty": 2,
+      "unit_price": 110.0,
+      "currency": "USD",
+      "total": 220.0
+    },
+    {
+      "name": "Product 3 - Multi-language test (বাংলা পণ্য 3 / हिन्दी उत्पाद 3 / منتج عربي 3)",
+      "description": "Detailed description for product 3 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 3। विस्तृत विवरण 3। وصف مفصل 3.",
+      "sku": "MULTI-003",
+      "qty": 3,
+      "unit_price": 120.0,
+      "currency": "USD",
+      "total": 360.0
+    },
+    {
+      "name": "Product 4 - Multi-language test (বাংলা পণ্য 4 / हिन्दी उत्पाद 4 / منتج عربي 4)",
+      "description": "Detailed description for product 4 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 4। विस्तृत विवरण 4। وصف مفصل 4.",
+      "sku": "MULTI-004",
+      "qty": 4,
+      "unit_price": 130.0,
+      "currency": "USD",
+      "total": 520.0
+    },
+    {
+      "name": "Product 5 - Multi-language test (বাংলা পণ্য 5 / हिन्दी उत्पाद 5 / منتج عربي 5)",
+      "description": "Detailed description for product 5 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 5। विस्तृत विवरण 5। وصف مفصل 5.",
+      "sku": "MULTI-005",
+      "qty": 5,
+      "unit_price": 140.0,
+      "currency": "USD",
+      "total": 700.0
+    },
+    {
+      "name": "Product 6 - Multi-language test (বাংলা পণ্য 6 / हिन्दी उत्पाद 6 / منتج عربي 6)",
+      "description": "Detailed description for product 6 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 6। विस्तृत विवरण 6। وصف مفصل 6.",
+      "sku": "MULTI-006",
+      "qty": 1,
+      "unit_price": 150.0,
+      "currency": "USD",
+      "total": 150.0
+    },
+    {
+      "name": "Product 7 - Multi-language test (বাংলা পণ্য 7 / हिन्दी उत्पाद 7 / منتج عربي 7)",
+      "description": "Detailed description for product 7 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 7। विस्तृत विवरण 7। وصف مفصل 7.",
+      "sku": "MULTI-007",
+      "qty": 2,
+      "unit_price": 160.0,
+      "currency": "USD",
+      "total": 320.0
+    },
+    {
+      "name": "Product 8 - Multi-language test (বাংলা পণ্য 8 / हिन्दी उत्पाद 8 / منتج عربي 8)",
+      "description": "Detailed description for product 8 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 8। विस्तृत विवरण 8। وصف مفصل 8.",
+      "sku": "MULTI-008",
+      "qty": 3,
+      "unit_price": 170.0,
+      "currency": "USD",
+      "total": 510.0
+    },
+    {
+      "name": "Product 9 - Multi-language test (বাংলা পণ্য 9 / हिन्दी उत्पाद 9 / منتج عربي 9)",
+      "description": "Detailed description for product 9 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 9। विस्तृत विवरण 9। وصف مفصل 9.",
+      "sku": "MULTI-009",
+      "qty": 4,
+      "unit_price": 180.0,
+      "currency": "USD",
+      "total": 720.0
+    },
+    {
+      "name": "Product 10 - Multi-language test (বাংলা পণ্য 10 / हिन्दी उत्पाद 10 / منتج عربي 10)",
+      "description": "Detailed description for product 10 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 10। विस्तृत विवरण 10। وصف مفصل 10.",
+      "sku": "MULTI-010",
+      "qty": 5,
+      "unit_price": 190.0,
+      "currency": "USD",
+      "total": 950.0
+    },
+    {
+      "name": "Product 11 - Multi-language test (বাংলা পণ্য 11 / हिन्दी उत्पाद 11 / منتج عربي 11)",
+      "description": "Detailed description for product 11 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 11। विस्तृत विवरण 11। وصف مفصل 11.",
+      "sku": "MULTI-011",
+      "qty": 1,
+      "unit_price": 200.0,
+      "currency": "USD",
+      "total": 200.0
+    },
+    {
+      "name": "Product 12 - Multi-language test (বাংলা পণ্য 12 / हिन्दी उत्पाद 12 / منتج عربي 12)",
+      "description": "Detailed description for product 12 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 12। विस्तृत विवरण 12। وصف مفصل 12.",
+      "sku": "MULTI-012",
+      "qty": 2,
+      "unit_price": 210.0,
+      "currency": "USD",
+      "total": 420.0
+    },
+    {
+      "name": "Product 13 - Multi-language test (বাংলা পণ্য 13 / हिन्दी उत्पाद 13 / منتج عربي 13)",
+      "description": "Detailed description for product 13 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 13। विस्तृत विवरण 13। وصف مفصل 13.",
+      "sku": "MULTI-013",
+      "qty": 3,
+      "unit_price": 220.0,
+      "currency": "USD",
+      "total": 660.0
+    },
+    {
+      "name": "Product 14 - Multi-language test (বাংলা পণ্য 14 / हिन्दी उत्पाद 14 / منتج عربي 14)",
+      "description": "Detailed description for product 14 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 14। विस्तृत विवरण 14। وصف مفصل 14.",
+      "sku": "MULTI-014",
+      "qty": 4,
+      "unit_price": 230.0,
+      "currency": "USD",
+      "total": 920.0
+    },
+    {
+      "name": "Product 15 - Multi-language test (বাংলা পণ্য 15 / हिन्दी उत्पाद 15 / منتج عربي 15)",
+      "description": "Detailed description for product 15 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 15। विस्तृत विवरण 15। وصف مفصل 15.",
+      "sku": "MULTI-015",
+      "qty": 5,
+      "unit_price": 240.0,
+      "currency": "USD",
+      "total": 1200.0
+    },
+    {
+      "name": "Product 16 - Multi-language test (বাংলা পণ্য 16 / हिन्दी उत्पाद 16 / منتج عربي 16)",
+      "description": "Detailed description for product 16 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 16। विस्तृत विवरण 16। وصف مفصل 16.",
+      "sku": "MULTI-016",
+      "qty": 1,
+      "unit_price": 250.0,
+      "currency": "USD",
+      "total": 250.0
+    },
+    {
+      "name": "Product 17 - Multi-language test (বাংলা পণ্য 17 / हिन्दी उत्पाद 17 / منتج عربي 17)",
+      "description": "Detailed description for product 17 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 17। विस्तृत विवरण 17। وصف مفصل 17.",
+      "sku": "MULTI-017",
+      "qty": 2,
+      "unit_price": 260.0,
+      "currency": "USD",
+      "total": 520.0
+    },
+    {
+      "name": "Product 18 - Multi-language test (বাংলা পণ্য 18 / हिन्दी उत्पाद 18 / منتج عربي 18)",
+      "description": "Detailed description for product 18 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 18। विस्तृत विवरण 18। وصف مفصل 18.",
+      "sku": "MULTI-018",
+      "qty": 3,
+      "unit_price": 270.0,
+      "currency": "USD",
+      "total": 810.0
+    },
+    {
+      "name": "Product 19 - Multi-language test (বাংলা পণ্য 19 / हिन्दी उत्पाद 19 / منتج عربي 19)",
+      "description": "Detailed description for product 19 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 19। विस्तृत विवरण 19। وصف مفصل 19.",
+      "sku": "MULTI-019",
+      "qty": 4,
+      "unit_price": 280.0,
+      "currency": "USD",
+      "total": 1120.0
+    },
+    {
+      "name": "Product 20 - Multi-language test (বাংলা পণ্য 20 / हिन्दी उत्पाद 20 / منتج عربي 20)",
+      "description": "Detailed description for product 20 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 20। विस्तृत विवरण 20। وصف مفصل 20.",
+      "sku": "MULTI-020",
+      "qty": 5,
+      "unit_price": 290.0,
+      "currency": "USD",
+      "total": 1450.0
+    },
+    {
+      "name": "Product 21 - Multi-language test (বাংলা পণ্য 21 / हिन्दी उत्पाद 21 / منتج عربي 21)",
+      "description": "Detailed description for product 21 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 21। विस्तृत विवरण 21। وصف مفصل 21.",
+      "sku": "MULTI-021",
+      "qty": 1,
+      "unit_price": 300.0,
+      "currency": "USD",
+      "total": 300.0
+    },
+    {
+      "name": "Product 22 - Multi-language test (বাংলা পণ্য 22 / हिन्दी उत्पाद 22 / منتج عربي 22)",
+      "description": "Detailed description for product 22 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 22। विस्तृत विवरण 22। وصف مفصل 22.",
+      "sku": "MULTI-022",
+      "qty": 2,
+      "unit_price": 310.0,
+      "currency": "USD",
+      "total": 620.0
+    },
+    {
+      "name": "Product 23 - Multi-language test (বাংলা পণ্য 23 / हिन्दी उत्पाद 23 / منتج عربي 23)",
+      "description": "Detailed description for product 23 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 23। विस्तृत विवरण 23। وصف مفصل 23.",
+      "sku": "MULTI-023",
+      "qty": 3,
+      "unit_price": 320.0,
+      "currency": "USD",
+      "total": 960.0
+    },
+    {
+      "name": "Product 24 - Multi-language test (বাংলা পণ্য 24 / हिन्दी उत्पाद 24 / منتج عربي 24)",
+      "description": "Detailed description for product 24 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 24। विस्तृत विवरण 24। وصف مفصل 24.",
+      "sku": "MULTI-024",
+      "qty": 4,
+      "unit_price": 330.0,
+      "currency": "USD",
+      "total": 1320.0
+    },
+    {
+      "name": "Product 25 - Multi-language test (বাংলা পণ্য 25 / हिन्दी उत्पाद 25 / منتج عربي 25)",
+      "description": "Detailed description for product 25 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 25। विस्तृत विवरण 25। وصف مفصل 25.",
+      "sku": "MULTI-025",
+      "qty": 5,
+      "unit_price": 340.0,
+      "currency": "USD",
+      "total": 1700.0
+    },
+    {
+      "name": "Product 26 - Multi-language test (বাংলা পণ্য 26 / हिन्दी उत्पाद 26 / منتج عربي 26)",
+      "description": "Detailed description for product 26 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 26। विस्तृत विवरण 26। وصف مفصل 26.",
+      "sku": "MULTI-026",
+      "qty": 1,
+      "unit_price": 350.0,
+      "currency": "USD",
+      "total": 350.0
+    },
+    {
+      "name": "Product 27 - Multi-language test (বাংলা পণ্য 27 / हिन्दी उत्पाद 27 / منتج عربي 27)",
+      "description": "Detailed description for product 27 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 27। विस्तृत विवरण 27। وصف مفصل 27.",
+      "sku": "MULTI-027",
+      "qty": 2,
+      "unit_price": 360.0,
+      "currency": "USD",
+      "total": 720.0
+    },
+    {
+      "name": "Product 28 - Multi-language test (বাংলা পণ্য 28 / हिन्दी उत्पाद 28 / منتج عربي 28)",
+      "description": "Detailed description for product 28 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 28। विस्तृत विवरण 28। وصف مفصل 28.",
+      "sku": "MULTI-028",
+      "qty": 3,
+      "unit_price": 370.0,
+      "currency": "USD",
+      "total": 1110.0
+    },
+    {
+      "name": "Product 29 - Multi-language test (বাংলা পণ্য 29 / हिन्दी उत्पाद 29 / منتج عربي 29)",
+      "description": "Detailed description for product 29 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 29। विस्तृत विवरण 29। وصف مفصل 29.",
+      "sku": "MULTI-029",
+      "qty": 4,
+      "unit_price": 380.0,
+      "currency": "USD",
+      "total": 1520.0
+    },
+    {
+      "name": "Product 30 - Multi-language test (বাংলা পণ্য 30 / हिन्दी उत्पाद 30 / منتج عربي 30)",
+      "description": "Detailed description for product 30 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 30। विस्तृत विवरण 30। وصف مفصل 30.",
+      "sku": "MULTI-030",
+      "qty": 5,
+      "unit_price": 390.0,
+      "currency": "USD",
+      "total": 1950.0
+    },
+    {
+      "name": "Product 31 - Multi-language test (বাংলা পণ্য 31 / हिन्दी उत्पाद 31 / منتج عربي 31)",
+      "description": "Detailed description for product 31 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 31। विस्तृत विवरण 31। وصف مفصل 31.",
+      "sku": "MULTI-031",
+      "qty": 1,
+      "unit_price": 400.0,
+      "currency": "USD",
+      "total": 400.0
+    },
+    {
+      "name": "Product 32 - Multi-language test (বাংলা পণ্য 32 / हिन्दी उत्पाद 32 / منتج عربي 32)",
+      "description": "Detailed description for product 32 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 32। विस्तृत विवरण 32। وصف مفصل 32.",
+      "sku": "MULTI-032",
+      "qty": 2,
+      "unit_price": 410.0,
+      "currency": "USD",
+      "total": 820.0
+    },
+    {
+      "name": "Product 33 - Multi-language test (বাংলা পণ্য 33 / हिन्दी उत्पाद 33 / منتج عربي 33)",
+      "description": "Detailed description for product 33 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 33। विस्तृत विवरण 33। وصف مفصل 33.",
+      "sku": "MULTI-033",
+      "qty": 3,
+      "unit_price": 420.0,
+      "currency": "USD",
+      "total": 1260.0
+    },
+    {
+      "name": "Product 34 - Multi-language test (বাংলা পণ্য 34 / हिन्दी उत्पाद 34 / منتج عربي 34)",
+      "description": "Detailed description for product 34 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 34। विस्तृत विवरण 34। وصف مفصل 34.",
+      "sku": "MULTI-034",
+      "qty": 4,
+      "unit_price": 430.0,
+      "currency": "USD",
+      "total": 1720.0
+    },
+    {
+      "name": "Product 35 - Multi-language test (বাংলা পণ্য 35 / हिन्दी उत्पाद 35 / منتج عربي 35)",
+      "description": "Detailed description for product 35 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 35। विस्तृत विवरण 35। وصف مفصل 35.",
+      "sku": "MULTI-035",
+      "qty": 5,
+      "unit_price": 440.0,
+      "currency": "USD",
+      "total": 2200.0
+    },
+    {
+      "name": "Product 36 - Multi-language test (বাংলা পণ্য 36 / हिन्दी उत्पाद 36 / منتج عربي 36)",
+      "description": "Detailed description for product 36 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 36। विस्तृत विवरण 36। وصف مفصل 36.",
+      "sku": "MULTI-036",
+      "qty": 1,
+      "unit_price": 450.0,
+      "currency": "USD",
+      "total": 450.0
+    },
+    {
+      "name": "Product 37 - Multi-language test (বাংলা পণ্য 37 / हिन्दी उत्पाद 37 / منتج عربي 37)",
+      "description": "Detailed description for product 37 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 37। विस्तृत विवरण 37। وصف مفصل 37.",
+      "sku": "MULTI-037",
+      "qty": 2,
+      "unit_price": 460.0,
+      "currency": "USD",
+      "total": 920.0
+    },
+    {
+      "name": "Product 38 - Multi-language test (বাংলা পণ্য 38 / हिन्दी उत्पाद 38 / منتج عربي 38)",
+      "description": "Detailed description for product 38 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 38। विस्तृत विवरण 38। وصف مفصل 38.",
+      "sku": "MULTI-038",
+      "qty": 3,
+      "unit_price": 470.0,
+      "currency": "USD",
+      "total": 1410.0
+    },
+    {
+      "name": "Product 39 - Multi-language test (বাংলা পণ্য 39 / हिन्दी उत्पाद 39 / منتج عربي 39)",
+      "description": "Detailed description for product 39 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 39। विस्तृत विवरण 39। وصف مفصل 39.",
+      "sku": "MULTI-039",
+      "qty": 4,
+      "unit_price": 480.0,
+      "currency": "USD",
+      "total": 1920.0
+    },
+    {
+      "name": "Product 40 - Multi-language test (বাংলা পণ্য 40 / हिन्दी उत्पाद 40 / منتج عربي 40)",
+      "description": "Detailed description for product 40 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 40। विस्तृत विवरण 40। وصف مفصل 40.",
+      "sku": "MULTI-040",
+      "qty": 5,
+      "unit_price": 490.0,
+      "currency": "USD",
+      "total": 2450.0
+    },
+    {
+      "name": "Product 41 - Multi-language test (বাংলা পণ্য 41 / हिन्दी उत्पाद 41 / منتج عربي 41)",
+      "description": "Detailed description for product 41 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 41। विस्तृत विवरण 41। وصف مفصل 41.",
+      "sku": "MULTI-041",
+      "qty": 1,
+      "unit_price": 500.0,
+      "currency": "USD",
+      "total": 500.0
+    },
+    {
+      "name": "Product 42 - Multi-language test (বাংলা পণ্য 42 / हिन्दी उत्पाद 42 / منتج عربي 42)",
+      "description": "Detailed description for product 42 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 42। विस्तृत विवरण 42। وصف مفصل 42.",
+      "sku": "MULTI-042",
+      "qty": 2,
+      "unit_price": 510.0,
+      "currency": "USD",
+      "total": 1020.0
+    },
+    {
+      "name": "Product 43 - Multi-language test (বাংলা পণ্য 43 / हिन्दी उत्पाद 43 / منتج عربي 43)",
+      "description": "Detailed description for product 43 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 43। विस्तृत विवरण 43। وصف مفصل 43.",
+      "sku": "MULTI-043",
+      "qty": 3,
+      "unit_price": 520.0,
+      "currency": "USD",
+      "total": 1560.0
+    },
+    {
+      "name": "Product 44 - Multi-language test (বাংলা পণ্য 44 / हिन्दी उत्पाद 44 / منتج عربي 44)",
+      "description": "Detailed description for product 44 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 44। विस्तृत विवरण 44। وصف مفصل 44.",
+      "sku": "MULTI-044",
+      "qty": 4,
+      "unit_price": 530.0,
+      "currency": "USD",
+      "total": 2120.0
+    },
+    {
+      "name": "Product 45 - Multi-language test (বাংলা পণ্য 45 / हिन्दी उत्पाद 45 / منتج عربي 45)",
+      "description": "Detailed description for product 45 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 45। विस्तृत विवरण 45। وصف مفصل 45.",
+      "sku": "MULTI-045",
+      "qty": 5,
+      "unit_price": 540.0,
+      "currency": "USD",
+      "total": 2700.0
+    },
+    {
+      "name": "Product 46 - Multi-language test (বাংলা পণ্য 46 / हिन्दी उत्पाद 46 / منتج عربي 46)",
+      "description": "Detailed description for product 46 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 46। विस्तृत विवरण 46। وصف مفصل 46.",
+      "sku": "MULTI-046",
+      "qty": 1,
+      "unit_price": 550.0,
+      "currency": "USD",
+      "total": 550.0
+    },
+    {
+      "name": "Product 47 - Multi-language test (বাংলা পণ্য 47 / हिन्दी उत्पाद 47 / منتج عربي 47)",
+      "description": "Detailed description for product 47 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 47। विस्तृत विवरण 47। وصف مفصل 47.",
+      "sku": "MULTI-047",
+      "qty": 2,
+      "unit_price": 560.0,
+      "currency": "USD",
+      "total": 1120.0
+    },
+    {
+      "name": "Product 48 - Multi-language test (বাংলা পণ্য 48 / हिन्दी उत्पाद 48 / منتج عربي 48)",
+      "description": "Detailed description for product 48 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 48। विस्तृत विवरण 48। وصف مفصل 48.",
+      "sku": "MULTI-048",
+      "qty": 3,
+      "unit_price": 570.0,
+      "currency": "USD",
+      "total": 1710.0
+    },
+    {
+      "name": "Product 49 - Multi-language test (বাংলা পণ্য 49 / हिन्दी उत्पाद 49 / منتج عربي 49)",
+      "description": "Detailed description for product 49 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 49। विस्तृत विवरण 49। وصف مفصل 49.",
+      "sku": "MULTI-049",
+      "qty": 4,
+      "unit_price": 580.0,
+      "currency": "USD",
+      "total": 2320.0
+    },
+    {
+      "name": "Product 50 - Multi-language test (বাংলা পণ্য 50 / हिन्दी उत्पाद 50 / منتج عربي 50)",
+      "description": "Detailed description for product 50 with multi-language support. This is a longer description to test text wrapping and page breaks. বিস্তারিত বিবরণ 50। विस्तृत विवरण 50। وصف مفصل 50.",
+      "sku": "MULTI-050",
+      "qty": 5,
+      "unit_price": 590.0,
+      "currency": "USD",
+      "total": 2950.0
+    }
+  ],
+  "totals": {
+    "subtotal": 52750.0,
+    "tax": 5275.0,
+    "grand_total": 58025.00000000001,
+    "currency": "USD"
+  },
+  "config": {
+    "page_size": "A4",
+    "background_template": "https://drm-file.fra1.digitaloceanspaces.com/invoice_watermark/user_id_2455_1665995537.jpg",
+    "watermark": "CONFIDENTIAL"
+  }
+}
